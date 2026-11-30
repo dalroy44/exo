@@ -20,7 +20,6 @@
   "TOI-270 d.st_teff": 3506.0
  },
  "arxiv": {
-  "2308.10763": "Transit Timing Variations in the three-planet system: TOI-270",
   "2403.03244": "Possible Hycean conditions in the sub-Neptune TOI-270 d",
   "2406.01955": "Chemical mapping of temperate sub-Neptune atmospheres: Constraining the deep-interior H2O/H2 using the atmospheric CO2/CH4",
   "2407.04685": "The miscibility of hydrogen and water in planetary atmospheres and interiors",
@@ -44,7 +43,8 @@
   "2609.04318": "Composition gradients in sub-Neptunes: K2-18 b and TOI-270 d as case studies",
   "2609.05264": "A Homogeneous Survey of JWST MIRI Transmission Spectra of 10 Exoplanets",
   "2609.17505": "Stellar Ages of M Dwarf Hosts of Temperate Sub-Neptunes",
-  "2609.34635": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST"
+  "2609.34635": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST",
+  "2611.32950": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
  },
  "mast": {
   "jw02759-o001_t001_niriss_clear-gr700xd-substrip256": "2759 NIRISS/SOSS release 60894.4731829",

@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   V1298 TAU  ·  JWST WATCH                   ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  20
-arXiv  ▁▁▁████  21
+MAST   ▁▁▁▁▁▁▁▁  20
+arXiv  ▁▁▁█████  21
 ```
 
 ## ▌ JWST coverage by instrument
@@ -35,23 +35,23 @@ NIRSPEC  █████░░░░░░░░░░░░░░░ 5
 | 2024-01-18 | ◉ public | 2149 | NIRSPEC/SLIT | `jw02149001001_02101_00001-seg001_nrs1` |
 | 2024-02-12 | ◉ public | 2149 | NIRSPEC/SLIT | `jw02149-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048` |
 | 2025-02-24 | ◉ public | 5959 | NIRSPEC/SLIT | `jw05959-o016_t001_nirspec_f290lp-g395h-s1600a1-sub2048` |
-| 2025-09-07 | ◉ public | 5959 | NIRISS/SOSS | `jw05959002001_04101_00001-seg001_nis` |
 | 2025-09-07 | ◉ public | 5959 | NIRISS/SOSS | `jw05959002001_04103_00001-seg001_nis` |
+| 2025-09-07 | ◉ public | 5959 | NIRISS/SOSS | `jw05959002001_04101_00001-seg001_nis` |
 | 2025-09-08 | ◉ public | 5959 | NIRISS/SOSS | `jw05959-o002_t001_niriss_clear-gr700xd-substrip96` |
 | 2025-09-11 | ◉ public | 5959 | NIRISS/SOSS | `jw05959017001_04101_00001-seg001_nis` |
 | 2025-09-11 | ◉ public | 5959 | NIRISS/SOSS | `jw05959017001_04103_00001-seg001_nis` |
 | 2025-09-12 | ◉ public | 5959 | NIRISS/SOSS | `jw05959-o017_t001_niriss_clear-gr700xd-substrip96` |
+| 2025-10-06 | ◉ public | 5959 | NIRISS/SOSS | `jw05959-o004_t001_niriss_clear-gr700xd-substrip96` |
 | 2025-10-06 | ◉ public | 5959 | NIRISS/SOSS | `jw05959004001_04101_00001-seg001_nis` |
 | 2025-10-06 | ◉ public | 5959 | NIRISS/SOSS | `jw05959004001_04103_00001-seg001_nis` |
-| 2025-10-06 | ◉ public | 5959 | NIRISS/SOSS | `jw05959-o004_t001_niriss_clear-gr700xd-substrip96` |
 | 2026-02-10 | ◉ public | 5959 | NIRSPEC/SLIT | `jw05959-o001_t001_nirspec_f290lp-g395h-s1600a1-sub2048` |
 | 2026-09-26 | ◉ public | 5882 | NIRSPEC/SLIT | `jw05882-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048` |
-| 2027-09-08 | ○ proprietary | 11831 | NIRISS/SOSS | `jw11831001001_04101_00001-seg001_nis` |
 | 2027-09-08 | ○ proprietary | 11831 | NIRISS/SOSS | `jw11831-o001_t001_niriss_clear-gr700xd-substrip96` |
 | 2027-09-08 | ○ proprietary | 11831 | NIRISS/SOSS | `jw11831001001_04103_00001-seg001_nis` |
-| ? | ? unknown | 11831 | NIRISS/IMAGE | `jw11831002001_xx103_00001_niriss` |
-| ? | ? unknown | 11831 | NIRISS/IMAGE | `jw11831002001_xx102_00001_niriss` |
+| 2027-09-08 | ○ proprietary | 11831 | NIRISS/SOSS | `jw11831001001_04101_00001-seg001_nis` |
 | ? | ? unknown | 11831 | NIRISS/IMAGE | `jw11831002001_xx104_00001_niriss` |
+| ? | ? unknown | 11831 | NIRISS/IMAGE | `jw11831002001_xx102_00001_niriss` |
+| ? | ? unknown | 11831 | NIRISS/IMAGE | `jw11831002001_xx103_00001_niriss` |
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -79,6 +79,7 @@ Star: Teff 4970.0 K, radius 1.32 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30     20     21    0  ·
 2026-11-23     20     21    0  ·
 2026-11-09     20     21    0  ·
 2026-11-02     20     21    0  ·

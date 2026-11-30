@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   GJ 9827  ·  JWST WATCH                     ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 10 | 0 | 2026-10-19 |
 | archive | ● ok | 3 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 16 | 0 | 2026-10-19 |
+| arxiv | ● ok | 18 | 2 | 2026-11-30 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  10
-arXiv  ▁▁▁▁▁▁▁  16
+MAST   ▁▁▁▁▁▁▁▁  10
+arXiv  ▁▁▁▁▁▁▁█  18
 ```
 
 ## ▌ JWST coverage by instrument
@@ -40,9 +40,9 @@ NIRSPEC  ████░░░░░░░░░░░░░░░░ 2
 | 2026-06-14 | ◉ public | 4818 | MIRI/SLITLESS | `jw04818002001_02101_00001-seg001_mirimage` |
 | 2026-06-14 | ◉ public | 4818 | MIRI/SLITLESS | `jw04818-o001_t001_miri_p750l-slitlessprism` |
 | ? | ? unknown | 12157 | MIRI/SLITLESS | `jw12157011001_xx103_00001_miri` |
-| ? | ? unknown | 12157 | MIRI/SLITLESS | `jw12157011001_xx102_00001_miri` |
 | ? | ? unknown | 12157 | MIRI/SLITLESS | `jw12157013001_xx103_00001_miri` |
 | ? | ? unknown | 12157 | MIRI/SLITLESS | `jw12157013001_xx102_00001_miri` |
+| ? | ? unknown | 12157 | MIRI/SLITLESS | `jw12157011001_xx102_00001_miri` |
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -56,19 +56,20 @@ Star: Teff 4236.0 K, radius 0.58 R☉
 
 ## ▌ Latest papers (arXiv)
 
+- [`2611.35110`](https://arxiv.org/abs/2611.35110)  Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d
+- [`2611.32950`](https://arxiv.org/abs/2611.32950)  A comparative analysis of the presence of haze in sub-Neptunes observed with JWST
 - [`2609.24970`](https://arxiv.org/abs/2609.24970)  Elemental Abundances of Cool Stars: A Spectroscopic Framework Applied to Five Planet-Host Stars
 - [`2606.02083`](https://arxiv.org/abs/2606.02083)  Escape of Water- and Metal-enriched Atmospheres from compact Hot mini-Neptunes with CHAIN
 - [`2602.12201`](https://arxiv.org/abs/2602.12201)  Oxygen left behind: Atmospheric Enrichment due to Fractionation in Sub-Neptunes using BOREAS
 - [`2512.04420`](https://arxiv.org/abs/2512.04420)  JWST Exoplanetary Worlds and Elemental Survey (JEWELS) I: High-Precision Chemical Abundances of 20 FGK Planet-Hosting Stars from JWST Cycle 2
 - [`2508.12865`](https://arxiv.org/abs/2508.12865)  An empirical determination of the Cosmic Shoreline
 - [`2410.03527`](https://arxiv.org/abs/2410.03527)  JWST/NIRISS reveals the water-rich "steam world" atmosphere of GJ 9827 d
-- [`2302.01479`](https://arxiv.org/abs/2302.01479)  Absence of extended atmospheres in low-mass star radius-gap planets GJ 9827 b, GJ 9827 d and TOI-1235 b
-- [`2208.01650`](https://arxiv.org/abs/2208.01650)  Planetary parameters, XUV environments and mass-loss rates for nearby gaseous planets with X-ray detected host-stars
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30     10     18    2  ●●
 2026-11-23     10     16    0  ·
 2026-11-09     10     16    0  ·
 2026-11-02     10     16    0  ·

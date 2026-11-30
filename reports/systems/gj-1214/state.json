@@ -8,7 +8,6 @@
   "GJ 1214 b.st_teff": 3101.0
  },
  "arxiv": {
-  "2004.04160": "Molecular Cross Sections for High Resolution Spectroscopy of Super Earths, Warm Neptunes and Hot Jupiters",
   "2110.00403": "Cross-sections for heavy atmospheres: H$_2$O continuum",
   "2201.11120": "A tentative detection of He I in the atmosphere of GJ 1214b",
   "2207.14121": "GJ 3090 b: one of the most favourable mini-Neptune for atmospheric characterisation",
@@ -32,7 +31,8 @@
   "2604.15292": "Cloudy with a chance of metals: Indications of CO$_2$ in the atmosphere of GJ 1214 b from high-resolution K-band spectroscopy",
   "2605.27353": "Impact of Clouds on the Atmosphere-Mantle Interface of Sub-Neptunes",
   "2608.19100": "Wet Removal and Cloud Enhancement: The Microphysics of Cloud-Haze Interactions on Sub-Neptunes",
-  "2609.35721": "Correcting stellar contamination in transmission spectroscopy with contemporaneous monitoring: Application to GJ 1214 b"
+  "2609.35721": "Correcting stellar contamination in transmission spectroscopy with contemporaneous monitoring: Application to GJ 1214 b",
+  "2611.32950": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
  },
  "mast": {
   "jw01185-o018_t009_nirspec_f290lp-g395h-s1600a1-sub2048": "1185 NIRSPEC/SLIT release 60510.60126152",

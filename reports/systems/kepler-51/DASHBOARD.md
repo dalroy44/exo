@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   KEPLER-51  ·  JWST WATCH                   ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  12
-arXiv  ▁▁▁▁▁▁▁  5
+MAST   ▁▁▁▁▁▁▁▁  12
+arXiv  ▁▁▁▁▁▁▁▁  5
 ```
 
 ## ▌ JWST coverage by instrument
@@ -36,13 +36,13 @@ NIRSPEC  ████████████████████ 12
 | 2024-05-31 | ◉ public | 2454 | NIRSPEC/SLIT | `jw02454001001_04101_00001-seg003_nrs2` |
 | 2024-05-31 | ◉ public | 2454 | NIRSPEC/SLIT | `jw02454001001_04101_00001-seg002_nrs2` |
 | 2024-06-02 | ◉ public | 2454 | NIRSPEC/SLIT | `jw02454001001_04101_00001-seg004_nrs2` |
-| 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04101_00001-seg001_nrs2` |
 | 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571-o001_t001_nirspec_clear-prism-s1600a1-sub512` |
+| 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04101_00001-seg001_nrs2` |
 | 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04101_00001-seg002_nrs2` |
 | 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04102_00001-seg003_nrs2` |
+| 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04101_00001-seg003_nrs2` |
 | 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04102_00001-seg002_nrs2` |
 | 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04102_00001-seg001_nrs2` |
-| 2024-06-27 | ◉ public | 2571 | NIRSPEC/SLIT | `jw02571001001_04101_00001-seg003_nrs2` |
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -67,6 +67,7 @@ Star: Teff 5674.0 K, radius 0.87 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30     12      5    0  ·
 2026-11-23     12      5    0  ·
 2026-11-09     12      5    0  ·
 2026-11-02     12      5    0  ·

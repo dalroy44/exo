@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   55 CNC  ·  JWST WATCH                      ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -10,17 +10,15 @@
 
 | source | status | total | new today | last change |
 |---|---|---:|---:|---|
-| mast | ● ok | 272 | 0 | 2026-10-19 |
+| mast | ● ok | 278 | 10 | 2026-11-30 |
 | archive | ● ok | 5 planets | 0 | 2026-10-19 |
-| arxiv | ● FAIL | 25 | 0 | 2026-10-19 |
-
-> ⚠ arxiv failed: TimeoutError('The read operation timed out') (showing previous data)
+| arxiv | ● ok | 25 | 0 | 2026-10-19 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  272
-arXiv  ▁▁▁▁▁▁▁  25
+MAST   ▁▁▁▁▁▁▁█  278
+arXiv  ▁▁▁▁▁▁▁▁  25
 ```
 
 ## ▌ JWST coverage by instrument
@@ -28,55 +26,55 @@ arXiv  ▁▁▁▁▁▁▁  25
 ```
 MIRI     ██░░░░░░░░░░░░░░░░░░ 28
 NIRCAM   █████████████████░░░ 235
-NIRISS   █░░░░░░░░░░░░░░░░░░░ 9
+NIRISS   █░░░░░░░░░░░░░░░░░░░ 15
 ```
 
 ## ▌ JWST observations
 
 | release | status | program | instrument | obs id |
 |---|---|---|---|---|
-| 2024-04-25 | ◉ public | 2084 | NIRCAM/IMAGE | `jw02084005001_04103_00001-seg009_nrca1` |
-| 2024-04-25 | ◉ public | 2084 | NIRCAM/IMAGE | `jw02084005001_04103_00001-seg013_nrca1` |
-| 2024-04-25 | ◉ public | 2084 | NIRCAM/IMAGE | `jw02084005001_04103_00001-seg017_nrca1` |
-| 2024-04-25 | ◉ public | 2084 | NIRCAM/IMAGE | `jw02084005001_04103_00001-seg020_nrca1` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg014_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg004_mirifulong` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg005_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg010_mirifulong` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/TARGACQ | `jw07875001001_02101_00001-seg001_mirimage` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg009_mirifushort` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg013_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifulong` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg001_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg003_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg004_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg007_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg008_mirifushort` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg003_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg001_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg009_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg002_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg004_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg009_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg008_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg005_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg011_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg012_mirifulong` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg010_mirifushort` |
+| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg007_mirifulong` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg002_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifushort` |
 | 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg003_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg010_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg005_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg008_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg011_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg013_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg012_mirifulong` |
-| ? | ? unknown | 12237 | NIRISS/IMAGE | `jw12237001001_xx103_00002_niriss` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00003-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg002_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00004-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00002-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04101_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04103_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00001-seg002_nis` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825001001_xx102_00001_niriss` |
-| ? | ? unknown | 12237 | NIRISS/IMAGE | `jw12237001001_xx102_00001_niriss` |
-| ? | ? unknown | 7875 | MIRI/IFU | `jw07875002001_xx102_00001_miri` |
+| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825004001_xx102_00001_niriss` |
 | ? | ? unknown | 7875 | MIRI/IFU | `jw07875003001_xx102_00001_miri` |
+| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825005001_xx102_00001_niriss` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825002001_xx102_00001_niriss` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825003001_xx102_00001_niriss` |
-| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825004001_xx102_00001_niriss` |
-| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825005001_xx102_00001_niriss` |
-| ? | ? unknown | 12237 | NIRISS/IMAGE | `jw12237001001_xx103_00001_niriss` |
-| ? | ? unknown | 12237 | NIRISS/IMAGE | `jw12237001001_xx104_00001_niriss` |
+| ? | ? unknown | 7875 | MIRI/IFU | `jw07875002001_xx102_00001_miri` |
 
-_Showing the 40 latest of 272; full list in `state.json`._
+_Showing the 40 latest of 278; full list in `state.json`._
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -92,19 +90,20 @@ Star: Teff 5198.0 K, radius 0.98 R☉
 
 ## ▌ Latest papers (arXiv)
 
-- [`1807.04301`](https://arxiv.org/abs/1807.04301)  The 55 Cnc system reassessed
-- [`1811.08348`](https://arxiv.org/abs/1811.08348)  Exoplanet Spectroscopy and Photometry with the Twinkle Space Telescope
-- [`1908.06299`](https://arxiv.org/abs/1908.06299)  Homogeneous Analysis of Hot Earths: Masses, Sizes, and Compositions
-- [`1911.09916`](https://arxiv.org/abs/1911.09916)  Volcanic activity and the exosphere of HD3167b
-- [`2003.05354`](https://arxiv.org/abs/2003.05354)  Atmospheric compositions and observability of nitrogen dominated ultra-short period super-Earths
-- [`2006.07403`](https://arxiv.org/abs/2006.07403)  A Geologically Robust Procedure For Observing Rocky Exoplanets to Ensure that Detection of Atmospheric Oxygen is an Earth-Like Biosignature
-- [`2007.03115`](https://arxiv.org/abs/2007.03115)  Arid or Cloudy: Characterizing the Atmosphere of the super-Earth 55 Cancri e using High-Resolution Spectroscopy
-- [`2009.10122`](https://arxiv.org/abs/2009.10122)  HORuS transmission spectroscopy of 55 Cnc e
+- [`2606.11866`](https://arxiv.org/abs/2606.11866)  Strong and variable stratospheric CO emission from lava-planet 55 Cnc e observed with NIRCam/JWST
+- [`2601.23235`](https://arxiv.org/abs/2601.23235)  The Effect of Tidal Heating and Volatile Budgets on the Outgassed Atmosphere of 55 Cancri e
+- [`2601.15927`](https://arxiv.org/abs/2601.15927)  Hot and cloudy: High temperature clouds in super-Earths and sub-Neptunes
+- [`2508.10386`](https://arxiv.org/abs/2508.10386)  Atmospheric Characterisation with the Twinkle Space Telescope Following Advances from JWST Observations
+- [`2504.17585`](https://arxiv.org/abs/2504.17585)  The tidal heating of the exoplanet 55 Cnc e. The role of the orbital eccentricity
+- [`2503.15196`](https://arxiv.org/abs/2503.15196)  Detectability of oxygen fugacity regimes in the magma ocean world 55 Cancri e at high spectral resolution
+- [`2408.10863`](https://arxiv.org/abs/2408.10863)  LavAtmos 2.0: Incorporating Volatiles Species in Vaporization Models
+- [`2407.12898`](https://arxiv.org/abs/2407.12898)  JWST reveals a rapid and strong day side variability of 55 Cancri e
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30    278     25   10  ●●●●●●●●●●
 2026-11-23    272     25    0  ·
 2026-11-09    272     25    0  ·
 2026-11-02    272     25    0  ·

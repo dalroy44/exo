@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   WASP-121  ·  JWST WATCH                    ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  4
-arXiv  ▁▁▁▁▁▁▁  25
+MAST   ▁▁▁▁▁▁▁▁  4
+arXiv  ▁▁▁▁▁▁▁▁  25
 ```
 
 ## ▌ JWST coverage by instrument
@@ -61,6 +61,7 @@ Star: Teff 6628.0 K, radius 1.461 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30      4     25    0  ·
 2026-11-23      4     25    0  ·
 2026-11-09      4     25    1  ●
 2026-11-02      4     25    0  ·

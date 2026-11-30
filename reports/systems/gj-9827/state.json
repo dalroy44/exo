@@ -35,7 +35,9 @@
   "2512.04420": "JWST Exoplanetary Worlds and Elemental Survey (JEWELS) I: High-Precision Chemical Abundances of 20 FGK Planet-Hosting Stars from JWST Cycle 2",
   "2602.12201": "Oxygen left behind: Atmospheric Enrichment due to Fractionation in Sub-Neptunes using BOREAS",
   "2606.02083": "Escape of Water- and Metal-enriched Atmospheres from compact Hot mini-Neptunes with CHAIN",
-  "2609.24970": "Elemental Abundances of Cool Stars: A Spectroscopic Framework Applied to Five Planet-Host Stars"
+  "2609.24970": "Elemental Abundances of Cool Stars: A Spectroscopic Framework Applied to Five Planet-Host Stars",
+  "2611.32950": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST",
+  "2611.35110": "Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d"
  },
  "mast": {
   "jw04098-o007_t005_niriss_clear-gr700xd-substrip256": "4098 NIRISS/SOSS release 60340.53575224",

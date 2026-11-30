@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   LTT 1445 A  ·  JWST WATCH                  ║
-║   checked 2026-11-23   ·   7 run-days logged ║
+║   checked 2026-11-30   ·   8 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 48 | 0 | 2026-10-19 |
 | archive | ● ok | 2 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 11 | 1 | 2026-11-23 |
+| arxiv | ● ok | 11 | 0 | 2026-11-23 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁  48
-arXiv  ▁▁▁▁▁▁█  11
+MAST   ▁▁▁▁▁▁▁▁  48
+arXiv  ▁▁▁▁▁▁██  11
 ```
 
 ## ▌ JWST coverage by instrument
@@ -101,6 +101,7 @@ Star: Teff 3562.0 K, radius 0.271 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-11-30     48     11    0  ·
 2026-11-23     48     11    1  ●
 2026-11-09     48     10    0  ·
 2026-11-02     48     10    0  ·
