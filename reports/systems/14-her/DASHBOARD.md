@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   14 HER  ·  JWST WATCH                      ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  2
-arXiv  ▁▁▁▁▁▁▁▁  2
+MAST   ▁▁▁▁▁▁▁▁▁  2
+arXiv  ▁▁▁▁▁▁▁▁▁  2
 ```
 
 ## ▌ JWST coverage by instrument
@@ -31,8 +31,8 @@ NIRCAM   ████████████████████ 2
 
 | release | status | program | instrument | obs id |
 |---|---|---|---|---|
-| 2025-05-19 | ◉ public | 3337 | NIRCAM/CORON | `jw03337-c1002_t001_nircam_f200w-maskrnd-sub320a335r` |
 | 2025-05-19 | ◉ public | 3337 | NIRCAM/CORON | `jw03337-c1002_t001_nircam_f444w-maskrnd-sub320a335r` |
+| 2025-05-19 | ◉ public | 3337 | NIRCAM/CORON | `jw03337-c1002_t001_nircam_f200w-maskrnd-sub320a335r` |
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -52,6 +52,7 @@ Star: Teff 5338.0 K, radius 0.93 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07      2      2    0  ·
 2026-11-30      2      2    0  ·
 2026-11-23      2      2    0  ·
 2026-11-09      2      2    0  ·

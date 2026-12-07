@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   HAT-P-26  ·  JWST WATCH                    ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  6
-arXiv  ▁▁▁▁▁███  5
+MAST   ▁▁▁▁▁▁▁▁▁  6
+arXiv  ▁▁▁▁▁████  5
 ```
 
 ## ▌ JWST coverage by instrument
@@ -60,6 +60,7 @@ Star: Teff 5079.0 K, radius 0.87 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07      6      5    0  ·
 2026-11-30      6      5    0  ·
 2026-11-23      6      5    0  ·
 2026-11-09      6      5    1  ●

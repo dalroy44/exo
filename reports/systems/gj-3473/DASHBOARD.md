@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   GJ 3473  ·  JWST WATCH                     ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 20 | 0 | 2026-10-19 |
 | archive | ● ok | 2 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 1 | 0 | 2026-10-19 |
+| arxiv | ● ok | 2 | 1 | 2026-12-07 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  20
-arXiv  ▁▁▁▁▁▁▁▁  1
+MAST   ▁▁▁▁▁▁▁▁▁  20
+arXiv  ▁▁▁▁▁▁▁▁█  2
 ```
 
 ## ▌ JWST coverage by instrument
@@ -31,25 +31,25 @@ MIRI     ████████████████████ 20
 
 | release | status | program | instrument | obs id |
 |---|---|---|---|---|
-| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg005_mirimage` |
-| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg002_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730002001_03101_00001-seg002_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg004_mirimage` |
-| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg001_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730002001_03101_00001-seg005_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg003_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730002001_03101_00001-seg001_mirimage` |
+| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg005_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730002001_03101_00001-seg003_mirimage` |
+| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg001_mirimage` |
+| 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730001001_03101_00001-seg002_mirimage` |
 | 2024-03-13 | ◉ public | 3730 | MIRI/IMAGE | `jw03730002001_03101_00001-seg004_mirimage` |
-| 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg002_mirimage` |
 | 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg005_mirimage` |
-| 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg001_mirimage` |
+| 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg002_mirimage` |
 | 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg003_mirimage` |
 | 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg004_mirimage` |
-| 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg005_mirimage` |
+| 2024-03-30 | ◉ public | 3730 | MIRI/IMAGE | `jw03730004001_03101_00001-seg001_mirimage` |
 | 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg004_mirimage` |
 | 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg001_mirimage` |
 | 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg002_mirimage` |
+| 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg005_mirimage` |
 | 2024-10-20 | ◉ public | 3730 | MIRI/IMAGE | `jw03730029001_03101_00001-seg003_mirimage` |
 
 ## ▌ Planets (NASA Exoplanet Archive)
@@ -63,12 +63,14 @@ Star: Teff 3347.0 K, radius 0.364 R☉
 
 ## ▌ Latest papers (arXiv)
 
+- [`2612.02752`](https://arxiv.org/abs/2612.02752)  A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds
 - [`2604.02332`](https://arxiv.org/abs/2604.02332)  Hot Rocks Survey V: Secondary Eclipse Photometry of GJ 3473 b with JWST/MIRI
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07     20      2    1  ●
 2026-11-30     20      1    0  ·
 2026-11-23     20      1    0  ·
 2026-11-09     20      1    0  ·

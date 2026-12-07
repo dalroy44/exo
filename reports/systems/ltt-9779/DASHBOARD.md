@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   LTT 9779  ·  JWST WATCH                    ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  3
-arXiv  ▁▁██████  13
+MAST   ▁▁▁▁▁▁▁▁▁  3
+arXiv  ▁▁███████  13
 ```
 
 ## ▌ JWST coverage by instrument
@@ -59,6 +59,7 @@ Star: Teff 5443.0 K, radius 0.949 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07      3     13    0  ·
 2026-11-30      3     13    0  ·
 2026-11-23      3     13    0  ·
 2026-11-09      3     13    0  ·

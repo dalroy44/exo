@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   GJ 504  ·  JWST WATCH                      ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,15 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 42 | 0 | 2026-10-19 |
 | archive | ● ok | 1 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 8 | 0 | 2026-10-19 |
+| arxiv | ● FAIL | 8 | 0 | 2026-10-19 |
+
+> ⚠ arxiv failed: <HTTPError 429: 'Unknown Error'> (showing previous data)
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  42
-arXiv  ▁▁▁▁▁▁▁▁  8
+MAST   ▁▁▁▁▁▁▁▁▁  42
+arXiv  ▁▁▁▁▁▁▁▁▁  8
 ```
 
 ## ▌ JWST coverage by instrument
@@ -86,19 +88,20 @@ Star: Teff 6234.0 K, radius 1.26 R☉
 
 ## ▌ Latest papers (arXiv)
 
-- [`2606.19228`](https://arxiv.org/abs/2606.19228)  JWST-TST High Contrast: First Direct Spectroscopy of GJ 504 b reveals Clouds and Possible Metal Enrichment
-- [`2605.29070`](https://arxiv.org/abs/2605.29070)  Next-generation Exo-REM atmospheric models: application to VHS 1256 b to emulate patchy clouds
-- [`2501.00104`](https://arxiv.org/abs/2501.00104)  First unambiguous detection of ammonia in the atmosphere of a planetary mass companion with JWST/MIRI coronagraphs
-- [`2409.14239`](https://arxiv.org/abs/2409.14239)  A High-Resolution Spectroscopic Survey of Directly Imaged Companion Hosts: I. Determination of diagnostic stellar abundances for planet formation and composition
-- [`1807.00657`](https://arxiv.org/abs/1807.00657)  The GJ 504 system revisited. Combining interferometric, radial velocity, and high contrast imaging data
-- [`1511.09183`](https://arxiv.org/abs/1511.09183)  The LEECH Exoplanet Imaging Survey: Characterization of the Coldest Directly Imaged Exoplanet, GJ 504 b, and Evidence for Super-Stellar Metallicity
-- [`1310.4183`](https://arxiv.org/abs/1310.4183)  Direct Imaging Detection of Methane in the Atmosphere of GJ 504 b
 - [`1307.2886`](https://arxiv.org/abs/1307.2886)  Direct Imaging of a Cold Jovian Exoplanet in Orbit around the Sun-like Star GJ 504
+- [`1310.4183`](https://arxiv.org/abs/1310.4183)  Direct Imaging Detection of Methane in the Atmosphere of GJ 504 b
+- [`1511.09183`](https://arxiv.org/abs/1511.09183)  The LEECH Exoplanet Imaging Survey: Characterization of the Coldest Directly Imaged Exoplanet, GJ 504 b, and Evidence for Super-Stellar Metallicity
+- [`1807.00657`](https://arxiv.org/abs/1807.00657)  The GJ 504 system revisited. Combining interferometric, radial velocity, and high contrast imaging data
+- [`2409.14239`](https://arxiv.org/abs/2409.14239)  A High-Resolution Spectroscopic Survey of Directly Imaged Companion Hosts: I. Determination of diagnostic stellar abundances for planet formation and composition
+- [`2501.00104`](https://arxiv.org/abs/2501.00104)  First unambiguous detection of ammonia in the atmosphere of a planetary mass companion with JWST/MIRI coronagraphs
+- [`2605.29070`](https://arxiv.org/abs/2605.29070)  Next-generation Exo-REM atmospheric models: application to VHS 1256 b to emulate patchy clouds
+- [`2606.19228`](https://arxiv.org/abs/2606.19228)  JWST-TST High Contrast: First Direct Spectroscopy of GJ 504 b reveals Clouds and Possible Metal Enrichment
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07     42      8    0  ·
 2026-11-30     42      8    0  ·
 2026-11-23     42      8    0  ·
 2026-11-09     42      8    0  ·

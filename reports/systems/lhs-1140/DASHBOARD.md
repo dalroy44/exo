@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   LHS 1140  ·  JWST WATCH                    ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 93 | 0 | 2026-11-23 |
 | archive | ● ok | 2 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 25 | 0 | 2026-10-19 |
+| arxiv | ● ok | 25 | 1 | 2026-12-07 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁██  93
-arXiv  ▁▁▁▁▁▁▁▁  25
+MAST   ▁▁▁▁▁▁███  93
+arXiv  ▁▁▁▁▁▁▁▁▁  25
 ```
 
 ## ▌ JWST coverage by instrument
@@ -87,6 +87,7 @@ Star: Teff 3096.0 K, radius 0.2159 R☉
 
 ## ▌ Latest papers (arXiv)
 
+- [`2612.02752`](https://arxiv.org/abs/2612.02752)  A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds
 - [`2609.34635`](https://arxiv.org/abs/2609.34635)  Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST
 - [`2608.19120`](https://arxiv.org/abs/2608.19120)  No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability
 - [`2608.18290`](https://arxiv.org/abs/2608.18290)  The Tidal Venus Phenomenon: Demographics and Case Studies
@@ -94,12 +95,12 @@ Star: Teff 3096.0 K, radius 0.2159 R☉
 - [`2608.13470`](https://arxiv.org/abs/2608.13470)  Strict Limits on Helium Absorption from LHS 1140 b from Four JWST NIRISS Transits
 - [`2607.12017`](https://arxiv.org/abs/2607.12017)  Biosignature detectability on transiting habitable worlds with ELT/ANDES
 - [`2601.22115`](https://arxiv.org/abs/2601.22115)  Densities of small planets around the M dwarfs TOI-4336 A and TOI-4342 with ESPRESSO: Three sub-Neptunes, one super-Earth, and a Neptune-mass candidate
-- [`2601.02621`](https://arxiv.org/abs/2601.02621)  Where does the simplified Stellar Contamination Model fail in Exoplanet Transmission Spectroscopy?
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07     93     25    1  ●
 2026-11-30     93     25    0  ·
 2026-11-23     93     25   12  ●●●●●●●●●●●●
 2026-11-09     82     25    0  ·

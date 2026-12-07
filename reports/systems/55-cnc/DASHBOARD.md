@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   55 CNC  ·  JWST WATCH                      ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -10,22 +10,22 @@
 
 | source | status | total | new today | last change |
 |---|---|---:|---:|---|
-| mast | ● ok | 278 | 10 | 2026-11-30 |
+| mast | ● ok | 302 | 25 | 2026-12-07 |
 | archive | ● ok | 5 planets | 0 | 2026-10-19 |
 | arxiv | ● ok | 25 | 0 | 2026-10-19 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁█  278
-arXiv  ▁▁▁▁▁▁▁▁  25
+MAST   ▁▁▁▁▁▁▁▂█  302
+arXiv  ▁▁▁▁▁▁▁▁▁  25
 ```
 
 ## ▌ JWST coverage by instrument
 
 ```
-MIRI     ██░░░░░░░░░░░░░░░░░░ 28
-NIRCAM   █████████████████░░░ 235
+MIRI     ███░░░░░░░░░░░░░░░░░ 52
+NIRCAM   ████████████████░░░░ 235
 NIRISS   █░░░░░░░░░░░░░░░░░░░ 15
 ```
 
@@ -33,48 +33,48 @@ NIRISS   █░░░░░░░░░░░░░░░░░░░ 15
 
 | release | status | program | instrument | obs id |
 |---|---|---|---|---|
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg005_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg010_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/TARGACQ | `jw07875001001_02101_00001-seg001_mirimage` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg009_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg013_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg001_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg007_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg008_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg003_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg001_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg002_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg004_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg009_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg008_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg005_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg011_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg012_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg010_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg006_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg007_mirifulong` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg002_mirifushort` |
-| 2027-04-25 | ○ proprietary | 7875 | MIRI/IFU | `jw07875001001_04102_00001-seg003_mirifulong` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00003-seg001_nis` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg002_nis` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04103_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04101_00001-seg001_nis` |
 | 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00001-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg001_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00002-seg002_nis` |
+| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00001-seg002_nis` |
 | 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00004-seg001_nis` |
 | 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_02101_00002-seg001_nis` |
 | 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00001-seg001_nis` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04101_00001-seg001_nis` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04103_00001-seg001_nis` |
-| 2027-11-28 | ○ proprietary | 12237 | NIRISS/SOSS | `jw12237001001_04102_00001-seg002_nis` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg006_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg001_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg004_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg011_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg005_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg002_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg004_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/TARGACQ | `jw07875002001_02101_00001-seg001_mirimage` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg002_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg003_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg007_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg009_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg010_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg013_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg014_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg001_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg003_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg006_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg008_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg005_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg009_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg008_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg012_mirifulong` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg007_mirifushort` |
+| 2027-12-04 | ○ proprietary | 7875 | MIRI/IFU | `jw07875002001_04102_00001-seg010_mirifushort` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825001001_xx102_00001_niriss` |
-| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825004001_xx102_00001_niriss` |
-| ? | ? unknown | 7875 | MIRI/IFU | `jw07875003001_xx102_00001_miri` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825005001_xx102_00001_niriss` |
+| ? | ? unknown | 7875 | MIRI/IFU | `jw07875003001_xx102_00001_miri` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825002001_xx102_00001_niriss` |
 | ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825003001_xx102_00001_niriss` |
-| ? | ? unknown | 7875 | MIRI/IFU | `jw07875002001_xx102_00001_miri` |
+| ? | ? unknown | 9825 | NIRISS/IMAGE | `jw09825004001_xx102_00001_niriss` |
 
-_Showing the 40 latest of 278; full list in `state.json`._
+_Showing the 40 latest of 302; full list in `state.json`._
 
 ## ▌ Planets (NASA Exoplanet Archive)
 
@@ -103,6 +103,7 @@ Star: Teff 5198.0 K, radius 0.98 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07    302     25   25  ●●●●●●●●●●●●
 2026-11-30    278     25   10  ●●●●●●●●●●
 2026-11-23    272     25    0  ·
 2026-11-09    272     25    0  ·

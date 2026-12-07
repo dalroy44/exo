@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   2MASS J01033563-5515561 A  ·  JWST WATCH   ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -19,8 +19,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  0
-arXiv  ▁▁▁▁▁▁▁▁  1
+MAST   ▁▁▁▁▁▁▁▁▁  0
+arXiv  ▁▁▁▁▁▁▁▁▁  1
 ```
 
 ## ▌ Planets (NASA Exoplanet Archive)
@@ -39,6 +39,7 @@ Star: Teff None K, radius None R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07      0      1    0  ·
 2026-11-30      0      1    0  ·
 2026-11-23      0      1    0  ·
 2026-11-09      0      1    0  ·

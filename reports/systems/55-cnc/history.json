@@ -419,5 +419,41 @@
    "archive": [],
    "arxiv": []
   }
+ },
+ {
+  "date": "2026-12-07",
+  "mast_n": 302,
+  "arxiv_n": 25,
+  "new": {
+   "mast": [
+    "jw07875002001_04102_00001-seg006_mirifulong",
+    "jw07875002001_04102_00001-seg001_mirifulong",
+    "jw07875002001_04102_00001-seg004_mirifulong",
+    "jw07875002001_04102_00001-seg011_mirifulong",
+    "jw07875002001_04102_00001-seg005_mirifulong",
+    "jw07875002001_04102_00001-seg002_mirifushort",
+    "jw07875002001_04102_00001-seg004_mirifushort",
+    "jw07875002001_02101_00001-seg001_mirimage",
+    "jw07875002001_04102_00001-seg002_mirifulong",
+    "jw07875002001_04102_00001-seg003_mirifulong",
+    "jw07875002001_04102_00001-seg007_mirifulong",
+    "jw07875002001_04102_00001-seg009_mirifulong",
+    "jw07875002001_04102_00001-seg010_mirifulong",
+    "jw07875002001_04102_00001-seg013_mirifulong",
+    "jw07875002001_04102_00001-seg014_mirifulong",
+    "jw07875002001_04102_00001-seg001_mirifushort",
+    "jw07875002001_04102_00001-seg003_mirifushort",
+    "jw07875002001_04102_00001-seg006_mirifushort",
+    "jw07875002001_04102_00001-seg008_mirifushort",
+    "jw07875002001_04102_00001-seg005_mirifushort",
+    "jw07875002001_04102_00001-seg009_mirifushort",
+    "jw07875002001_04102_00001-seg008_mirifulong",
+    "jw07875002001_04102_00001-seg012_mirifulong",
+    "jw07875002001_04102_00001-seg007_mirifushort",
+    "jw07875002001_04102_00001-seg010_mirifushort"
+   ],
+   "archive": [],
+   "arxiv": []
+  }
  }
 ]

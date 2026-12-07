@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   WASP-107  ·  JWST WATCH                    ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -17,8 +17,8 @@
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  31
-arXiv  ▁▁▁▁▁▁▁▁  23
+MAST   ▁▁▁▁▁▁▁▁▁  31
+arXiv  ▁▁▁▁▁▁▁▁▁  23
 ```
 
 ## ▌ JWST coverage by instrument
@@ -90,6 +90,7 @@ Star: Teff 4425.0 K, radius 0.657 R☉
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07     31     23    0  ·
 2026-11-30     31     23    0  ·
 2026-11-23     31     23    0  ·
 2026-11-09     31     23    0  ·

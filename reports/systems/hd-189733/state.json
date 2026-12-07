@@ -8,7 +8,6 @@
   "HD 189733 b.st_teff": 5052.0
  },
  "arxiv": {
-  "2304.03839": "Characterisation of the upper atmospheres of HAT-P-32 b, WASP-69 b, GJ 1214 b, and WASP-76 b through their He I triplet absorption",
   "2307.03058": "Hydrodynamic atmospheric escape in HD 189733 b: Signatures of carbon and hydrogen measured with the Hubble Space Telescope",
   "2308.14510": "ATMOSPHERIX: I- An open source high resolution transmission spectroscopy pipeline for exoplanets atmospheres with SPIRou",
   "2310.06681": "An ESPRESSO view of HD 189733 system. Broadband transmission spectrum, differential rotation, and system architecture",
@@ -32,7 +31,8 @@
   "2603.13463": "Exploring the surface of HD 189733 via Doppler shadow analysis of planetary transits",
   "2603.17574": "Searching for Molecular Signatures in 14 Transiting Exoplanets with SPIRou",
   "2607.06491": "A parameterised approach to disequilibrium retrievals in the JWST era: Application to NIRCam observations of HD 189733b",
-  "2607.08910": "Tentative detection of circularly polarized bursty radio emissions from the HD 189733 exoplanetary system using NenuFAR beamformed observations"
+  "2607.08910": "Tentative detection of circularly polarized bursty radio emissions from the HD 189733 exoplanetary system using NenuFAR beamformed observations",
+  "2612.02146": "Chromatic Doppler tomography: Exploring HD 209458 b and HD 189733 b"
  },
  "mast": {
   "jw01185-o001_t001_nircam_f444w-grismr-subgrism64": "1185 NIRCAM/GRISM release 60216.21019673",

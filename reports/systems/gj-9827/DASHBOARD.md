@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   GJ 9827  ·  JWST WATCH                     ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 10 | 0 | 2026-10-19 |
 | archive | ● ok | 3 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 18 | 2 | 2026-11-30 |
+| arxiv | ● ok | 19 | 1 | 2026-12-07 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  10
-arXiv  ▁▁▁▁▁▁▁█  18
+MAST   ▁▁▁▁▁▁▁▁▁  10
+arXiv  ▁▁▁▁▁▁▁▆█  19
 ```
 
 ## ▌ JWST coverage by instrument
@@ -56,6 +56,7 @@ Star: Teff 4236.0 K, radius 0.58 R☉
 
 ## ▌ Latest papers (arXiv)
 
+- [`2611.41475`](https://arxiv.org/abs/2611.41475)  Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d
 - [`2611.35110`](https://arxiv.org/abs/2611.35110)  Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d
 - [`2611.32950`](https://arxiv.org/abs/2611.32950)  A comparative analysis of the presence of haze in sub-Neptunes observed with JWST
 - [`2609.24970`](https://arxiv.org/abs/2609.24970)  Elemental Abundances of Cool Stars: A Spectroscopic Framework Applied to Five Planet-Host Stars
@@ -63,12 +64,12 @@ Star: Teff 4236.0 K, radius 0.58 R☉
 - [`2602.12201`](https://arxiv.org/abs/2602.12201)  Oxygen left behind: Atmospheric Enrichment due to Fractionation in Sub-Neptunes using BOREAS
 - [`2512.04420`](https://arxiv.org/abs/2512.04420)  JWST Exoplanetary Worlds and Elemental Survey (JEWELS) I: High-Precision Chemical Abundances of 20 FGK Planet-Hosting Stars from JWST Cycle 2
 - [`2508.12865`](https://arxiv.org/abs/2508.12865)  An empirical determination of the Cosmic Shoreline
-- [`2410.03527`](https://arxiv.org/abs/2410.03527)  JWST/NIRISS reveals the water-rich "steam world" atmosphere of GJ 9827 d
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07     10     19    1  ●
 2026-11-30     10     18    2  ●●
 2026-11-23     10     16    0  ·
 2026-11-09     10     16    0  ·

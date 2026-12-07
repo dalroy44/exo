@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║   HD 80606  ·  JWST WATCH                    ║
-║   checked 2026-11-30   ·   8 run-days logged ║
+║   checked 2026-12-07   ·   9 run-days logged ║
 ╚══════════════════════════════════════════════╝
 ```
 [← all systems](../../INDEX.md)
@@ -12,13 +12,13 @@
 |---|---|---:|---:|---|
 | mast | ● ok | 2 | 0 | 2026-10-19 |
 | archive | ● ok | 1 planets | 0 | 2026-10-19 |
-| arxiv | ● ok | 9 | 0 | 2026-10-19 |
+| arxiv | ● ok | 10 | 1 | 2026-12-07 |
 
 ## ▌ Trend (per run-day, oldest → newest)
 
 ```
-MAST   ▁▁▁▁▁▁▁▁  2
-arXiv  ▁▁▁▁▁▁▁▁  9
+MAST   ▁▁▁▁▁▁▁▁▁  2
+arXiv  ▁▁▁▁▁▁▁▁█  10
 ```
 
 ## ▌ JWST coverage by instrument
@@ -45,6 +45,7 @@ Star: Teff 5565.0 K, radius 1.05 R☉
 
 ## ▌ Latest papers (arXiv)
 
+- [`2611.40212`](https://arxiv.org/abs/2611.40212)  The high-eccentricity exoplanet HD 80606 b: Probing general relativistic apsidal precession and tidal effects
 - [`2602.09129`](https://arxiv.org/abs/2602.09129)  Limits on the Post-eclipse Emission Spectrum of HD 80606 b From High-Resolution Spectroscop
 - [`2403.01026`](https://arxiv.org/abs/2403.01026)  Examining the detectability of ringing on highly eccentric exoplanets
 - [`2209.05910`](https://arxiv.org/abs/2209.05910)  The Climate and Compositional Variation of the Highly Eccentric Planet HD 80606 b -- the rise and fall of carbon monoxide and elemental sulfur
@@ -52,12 +53,12 @@ Star: Teff 5565.0 K, radius 1.05 R☉
 - [`1805.04067`](https://arxiv.org/abs/1805.04067)  Reassessing Exoplanet Light Curves with a Thermal Model
 - [`1606.01105`](https://arxiv.org/abs/1606.01105)  Direct Measure of Radiative and Dynamical Properties of an Exoplanet Atmosphere
 - [`1507.08125`](https://arxiv.org/abs/1507.08125)  HD 80606: Searching the chemical signature of planet formation
-- [`1008.4800`](https://arxiv.org/abs/1008.4800)  Probing potassium in the atmosphere of HD 80606b with tunable filter transit spectrophotometry from the Gran Telescopio Canarias
 
 ## ▌ History
 
 ```
 date         MAST  arXiv  new  changes
+2026-12-07      2     10    1  ●
 2026-11-30      2      9    0  ·
 2026-11-23      2      9    0  ·
 2026-11-09      2      9    0  ·

@@ -14,7 +14,6 @@
   "LHS 1140 c.st_teff": 3096.0
  },
  "arxiv": {
-  "2010.06928": "Planetary system LHS 1140 revisited with ESPRESSO and TESS",
   "2011.08815": "Hubble WFC3 Spectroscopy of the Habitable-zone Super-Earth LHS 1140 b",
   "2012.11426": "Detectability of biosignatures on LHS 1140 b",
   "2208.01650": "Planetary parameters, XUV environments and mass-loss rates for nearby gaseous planets with X-ray detected host-stars",
@@ -38,7 +37,8 @@
   "2608.13473": "No Helium Detected in LHS 1140 b from Four JWST NIRISS/SOSS Transits",
   "2608.18290": "The Tidal Venus Phenomenon: Demographics and Case Studies",
   "2608.19120": "No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability",
-  "2609.34635": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST"
+  "2609.34635": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST",
+  "2612.02752": "A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds"
  },
  "mast": {
   "jw02334-o001_t001_nirspec_f290lp-g395h-s1600a1-sub2048": "2334 NIRSPEC/SLIT release 60522.61453694",
